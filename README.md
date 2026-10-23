@@ -15,7 +15,7 @@ I like to be as transparent as possible in how I work. If you'd like to see my n
 Everything I've sent upstream is [in one search](https://github.com/search?q=author%3AZaneham+is%3Apr+-user%3AZaneham&type=pullrequests&s=created&o=desc).
 
 - **[OCaml](https://github.com/ocaml/ocaml/pulls?q=is%3Apr+author%3AZaneham)** - Native code compiler backend. Atomics across all five architectures, square root, fused multiply-add, rounding and bit counting as single instructions, and bulk operations on float arrays
-- **[LLVM](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3AZaneham)** - X86 backend and MC layer, mostly the Intel syntax matcher and the encoder
+- **[LLVM](https://github.com/llvm/llvm-project/pulls?q=is%3Apr+author%3AZaneham)** - X86 backend and MC layer, mostly the Intel syntax matcher and the encoder. Also, HLASM too!
 - **[LFortran](https://github.com/lfortran/lfortran/pulls?q=is%3Apr+author%3AZaneham)** - Legacy F77 intrinsics and GPU offloading for `do concurrent`
 - **[Solo5](https://github.com/Solo5/solo5/pulls?q=is%3Apr+author%3AZaneham)** - riscv64 support for the spt target
 - **[z390](https://github.com/z390development/z390/pulls?q=is%3Apr+author%3AZaneham)** - Core contributor to the IBM mainframe assembler/emulator, including COBOL macros, VSAM enhancements, and NIST test suite work
