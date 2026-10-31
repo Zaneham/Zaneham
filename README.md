@@ -1,6 +1,6 @@
 # G'day, Kia Ora
 
-I'm Zane, from NZ. I like me a bevvy and a splash of assembler. I usually dabble with computers several years older than me and occasionally I produce something quite useful.
+I'm Zane, from NZ. I like me a cuppa tea and a splash of assembler. I usually dabble with computers several years older than me and occasionally I produce something quite useful.
 
 Everything is built from primary sources, original manuals, and the occasional declassified document.
 
@@ -42,7 +42,7 @@ Based in New Zealand, GMT+12/13
 
 **zanehambly@gmail.com**
 
-My profile picture for the next wee while is not me, I'm not nearly as handsome, it's Barry, 63. [knowyourmeme.com/memes/barry-63](https://knowyourmeme.com/memes/barry-63)
+My profile picture for the next wee while is a lovely black bear cub caught on a trail cam!
 
 ---
 
