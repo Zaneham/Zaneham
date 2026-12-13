@@ -1,6 +1,6 @@
 # G'day, Kia Ora
 
-I'm Zane, from NZ. I like me a cuppa tea and a splash of assembler. I usually dabble with computers several years older than me and occasionally I produce something quite useful.
+I'm Zane, from NZ. I like me a cuppa tea and a splash of assembler. I usually dabble with computers several years older than me and occasionally I produce something quite useful. I've been a collector of older manuals since 2021, I've even gotten a few of them scanned too, and it's how I got into low level programming.
 
 Everything is built from primary sources, original manuals, and the occasional declassified document.
 
